@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aswini B - Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(120deg, #f3e7ff, #e3d9ff, #d1c4e9, #b39ddb);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;
+      color: #333;
+      line-height: 1.6;
+    }
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    header {
+      background: rgba(90, 72, 153, 0.8);
+      color: white;
+      padding: 15px 30px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 { font-size: 22px; }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: #ffd700; }
+    section { padding: 60px 20px; text-align: center; }
+    #hero {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: rgba(90, 72, 153, 0.7);
+      border-radius: 20px;
+      margin: 20px;
+      color: white;
+    }
+    #hero h1 { font-size: 42px; margin-bottom: 10px; }
+    #hero p { font-size: 20px; margin-bottom: 20px; }
+    h2 { margin-bottom: 15px; font-size: 28px; color: #4a148c; }
+    h3 { margin-bottom: 10px; font-size: 20px; color: #444; }
+    .card {
+      background: white;
+      margin: 15px auto;
+      padding: 20px;
+      border-radius: 12px;
+      max-width: 700px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+    .card:hover { transform: scale(1.05); }
+    footer {
+      background: #4a148c;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      margin-top: 15px;
+      border: none;
+      border-radius: 8px;
+      background: #6a1b9a;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .btn:hover { background: #9c27b0; }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>Aswini B</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#hobbies">Hobbies</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero">
+    <h1> Aswini B </h1>
+    <p>Studying 2nd BCA</p>
+    <button class="btn" onclick="scrollToSection('about')">Explore More</button>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>Hello, I'm <b>Aswini B</b>, a passionate student pursuing my 2nd year of <b>BCA</b> at 
+      <b>Arcot Sri Mahalakshmi Women College (Autonomous), Vilapakkam, Ranipet</b>. 🎓</p>
+      <p>I am a creative and disciplined individual with strong interest in technology, design, and communication. 💡</p>
+      <p>🌟 I am good in English and communication, which helps me express ideas clearly and work well in teams.</p>
+      <p>🤝 I believe in continuous learning and adapting to new challenges to grow academically and personally.</p>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="card">
+      <p>🎓 Currently pursuing <b>BCA (2nd Year)</b> at <b>Arcot Sri Mahalakshmi Women College (Autonomous), Vilapakkam, Ranipet</b>.</p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="card">💻 Computer Knowledge</div>
+    <div class="card">🖋️ Story Writing & Creativity</div>
+    <div class="card">📸 Photography Skills</div>
+    <div class="card">🍰 Baking & Presentation</div>
+    <div class="card">🗣️ Fluent in English & Communication</div>
+    <div class="card">🤝 Teamwork & Discipline</div>
+  </section>
+
+  <!-- Hobbies -->
+  <section id="hobbies">
+    <h2>Hobbies</h2>
+    <div class="card">📸 Photography</div>
+    <div class="card">🍰 Baking</div>
+    <div class="card">✍️ Story Writing</div>
+    <div class="card">🎨 Drawing & Creative Crafts</div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <div class="card">
+      <p>📧 Email: <a href="mailto:ashwini090625@gmail.com">ashwini090625@gmail.com</a></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; <span id="year"></span> Aswini B. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Smooth scroll
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({ behavior: "smooth" });
+    }
+    // Auto update year in footer
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
